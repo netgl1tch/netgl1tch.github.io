@@ -108,7 +108,7 @@ At this point, it is possible to highlight some findings:
 
 For more convenient interaction with a DC and further use of Kerberos, it's recommended to do the following steps:
 
-### 1) Add name resolution to `/etc/hosts`:
+### 1) Add a hostname-to-IP mapping to `/etc/hosts`:
 
 ```bash
 10.129.244.95    DC01.pirate.htb pirate.htb DC01
@@ -120,7 +120,7 @@ For more convenient interaction with a DC and further use of Kerberos, it's reco
 nxc smb dc01.pirate.htb --generate-krb5-file /etc/krb5.conf
 ```
 
-### 3) Synchronize the time:
+### 3) Synchronize the system clock:
 
 ```bash
 sudo timedatectl set-ntp false

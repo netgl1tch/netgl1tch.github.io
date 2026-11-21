@@ -2,14 +2,15 @@ items:
   - title: HackTheBox
     url: /writeups/htb
     writeups:
+      - name: PingPong
+        url: /writeups/htb/pingpong
+        os: Windows
+        level: insane
+        status: retired
       - name: Pirate
         url: /writeups/htb/pirate
         os: Windows
         level: hard
-      # - name: Logging
-      #   url: /writeups/htb/logging
-      #   os: Windows
-      #   level: medium
       - name: CCTV
         url: /writeups/htb/cctv
         os: Linux

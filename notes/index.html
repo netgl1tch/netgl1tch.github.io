@@ -8,8 +8,8 @@ tab_title: notes
 <hr>
 <h3>~# w1ll be $oon</h3>
 
-
-<!-- {% for note in site.data.notes %}
+<!-- 
+{% for note in site.data.notes %}
 <div class="notes-group">
 
         <h2>
@@ -21,6 +21,11 @@ tab_title: notes
         {% for topic in note.topics %}
             <div>
                 <a href="{{topic.url}}" style="margin-left: 30px;"><span style="color: rgb(138, 43, 226);"></span> {{topic.title}}</a>
+                 {% if topic.category %}
+                 <div class="writeups-tags">
+                    <p class="writeup-tag os"> {{topic.category}} </p>
+               </div>
+                {% endif %}
             </div>
             {% for theme in topic.themes %}
                 <a style="display: block;margin-left: 50px;" href="{{theme.url}}"><span style="color: rgb(138, 43, 226);">-</span> {{theme.name}}</a>
