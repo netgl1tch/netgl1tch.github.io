@@ -2,6 +2,11 @@ items:
   - title: HackTheBox
     url: /writeups/htb
     writeups:
+      - name: Bedside
+        url: /writeups/htb/bedside
+        os: Linux
+        level: medium
+        status: retired
       - name: PingPong
         url: /writeups/htb/pingpong
         os: Windows

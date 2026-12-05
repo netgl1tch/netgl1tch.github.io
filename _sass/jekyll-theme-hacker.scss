@@ -104,8 +104,8 @@ body::before {
   background: repeating-linear-gradient(
     to bottom,
     rgba(0,0,0,0) 0px,
-    rgba(0,0,0,0) 5px,
-    rgba(3, 255, 3, 0.104) 10px
+    rgba(132, 0, 255, 0.184) 5px,
+    rgba(3, 255, 32, 0.126) 10px
   );
   opacity: 0.3;
   z-index: 1;
@@ -157,7 +157,7 @@ hr {
   align-items: center;
 }
 
-/* ===== ТВОЙ ОРИГИНАЛЬНЫЙ GLITCH ===== */
+/* ===== GLITCH ===== */
 
 @keyframes glitchlogo {
   0%, 100% {
@@ -182,6 +182,11 @@ hr {
                  2.5px -2.5px 0 rgb(200, 255, 0);
     opacity: 1;
   }
+}
+
+.block_404 
+{
+  -webkit-animation: wiggle 0.4s;
 }
 
 /* wiggle */
@@ -302,7 +307,7 @@ hr {
 
   pre {
     position: relative;
-    background: #020402;
+    background: #02040246;
     border: 1px solid $green-ui;
     padding: 22px 16px 16px;
     margin: 1.5rem 0;
@@ -313,6 +318,8 @@ hr {
     box-shadow:
       0 0 20px rgba(57,255,20,.12),
       inset 0 0 10px rgba(0,255,0,.05);
+          transition: ease .3s ;
+
 
     /* terminal header dots */
     &::before {
@@ -328,6 +335,10 @@ hr {
       box-shadow:
         18px 0 0 #a95eea,
         36px 0 0 #27c93f;
+    }
+    &:hover {
+      background: #0204029e;
+      transition: ease .3s ;
     }
 
     code {
@@ -564,9 +575,9 @@ hr {
   padding: 5px;
   font-weight: bold;
 }
-.highlight_s
+.highlight_s, .highlight_dir
 {
-  color: #ff5500;
+  color: #ff67bd;
   background-color: #000000b1;
   padding: 5px;
   font-weight: bold;
@@ -598,7 +609,16 @@ hr {
   text-align: center;
   font-weight: bold;
 }
-
+.highlight_note
+{
+  color: #78d9ffa8;
+  font-size: 1.05em;
+  display: block;
+  background-color: #0000003b;
+  padding: 10px;
+  box-shadow: 0 0 5px 1px #0000003d;
+  font-weight: bold;
+}
 /* ======================================================
    ATTACK PATH / NODES
 ====================================================== */
